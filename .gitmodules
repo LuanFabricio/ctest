@@ -1,0 +1,3 @@
+[submodule "submodules/log.h"]
+	path = submodules/log.h
+	url = git@github.com:LuanFabricio/log.h.git

@@ -1,0 +1,6 @@
+-I
+include
+-I
+submodules/log.h/include
+-I
+.
